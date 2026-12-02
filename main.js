@@ -97,6 +97,38 @@
       .join("");
   }
 
+  // ---------------- RESEARCH PAPERS ----------------
+  function renderPapers() {
+    const c = SITE.papers;
+    if (!c) return;
+    $("#papers-eyebrow").textContent = c.eyebrow;
+    $("#papers-heading").textContent = c.heading;
+    $("#papers-intro").textContent = c.intro;
+    const issn = [c.issnOnline && `ISSN ${c.issnOnline} (online)`, c.issnPrint && `ISSN ${c.issnPrint} (print)`].filter(Boolean);
+    const issnEl = $("#papers-issn");
+    issnEl.textContent = issn.join("  \u00b7  ");
+    issnEl.hidden = issn.length === 0;
+    $("#papers-list").innerHTML = c.items
+      .map(
+        (p) => `
+      <li class="paper-item">
+        <div class="paper-main">
+          <div class="paper-topic">${escapeHtml(p.topic)}</div>
+          <h3><a href="${p.pdf}" target="_blank" rel="noopener">${escapeHtml(p.title)}</a></h3>
+          ${p.subtitle ? `<p class="paper-sub">${escapeHtml(p.subtitle)}</p>` : ""}
+          <p class="paper-summary">${escapeHtml(p.summary)}</p>
+        </div>
+        <div class="paper-side">
+          <div class="paper-author">${escapeHtml(p.author)}</div>
+          <div class="paper-pages">PDF &middot; ${p.pages} pages</div>
+          ${p.doi ? `<a class="paper-doi" href="https://doi.org/${escapeHtml(p.doi)}" target="_blank" rel="noopener">DOI ${escapeHtml(p.doi)}</a>` : ""}
+          <a class="paper-link" href="${p.pdf}" target="_blank" rel="noopener">Read paper &rarr;</a>
+        </div>
+      </li>`
+      )
+      .join("");
+  }
+
   // ---------------- MISSION ----------------
   function renderMission() {
     $("#mission-heading").textContent = SITE.mission.heading;
@@ -190,6 +222,7 @@
     renderHero();
     renderPublications();
     renderPrograms();
+    renderPapers();
     renderMission();
     renderTeam();
     renderSubmissions();

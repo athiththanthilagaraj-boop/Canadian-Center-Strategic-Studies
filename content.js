@@ -45,7 +45,7 @@ const SITE = {
   nav: [
     { label: "Publications", href: "#publications" },
     { label: "Interviews", href: "#programs" },
-    { label: "Journal", href: "#programs" },
+    { label: "Journal", href: "#journal" },
     { label: "Events", href: "#programs" },
     { label: "About", href: "#about" },
     { label: "Submissions", href: "#submissions" },
@@ -220,10 +220,10 @@ const SITE = {
     },
     {
       title: "Journal",
-      subtitle: "Print & Digital",
+      subtitle: "Research Papers",
       description:
         "Our team is developing a journal that will publish contributors' work under a permanent DOI.",
-      href: "#",
+      href: "#journal",
     },
     {
       title: "About Us",
@@ -233,6 +233,70 @@ const SITE = {
       href: "#about",
     },
   ],
+
+  // ---------------------------------------------------------------------
+  // RESEARCH PAPERS — full-length papers published as PDFs.
+  // To add one: put its PDF in the /papers folder, then copy an entry in
+  // `items` below and fill it in. `pdf` is the file path. Newest first.
+  // `doi` is optional: once a paper has one, enter it as "10.xxxx/xxxx"
+  // and a DOI link appears beside that paper. Leave "" until then.
+  // ---------------------------------------------------------------------
+  papers: {
+    eyebrow: "Journal",
+    heading: "Full-length studies.",
+    // Fill in once allocated, e.g. "1234-5678" (online) and "1234-567X" (print).
+    // Leave as "" and nothing is shown on the site.
+    issnOnline: "",
+    issnPrint: "",
+    intro:
+      "Longer research papers by student contributors, each with full notes and bibliography. Open any paper as a PDF.",
+    items: [
+      {
+        title: "Surface Drones and the Potential Death of the Fleet-in-Being",
+        subtitle: "",
+        author: "Kayvan Amyot-Ariya",
+        topic: "Naval Warfare",
+        pages: 8,
+        summary:
+          "Ukraine\u2019s system of sea denial, leveraging land-based anti-ship missiles and a variety of uncrewed platforms, has added costs to the Russian Black Sea Fleet\u2019s operations and forced it to move its base from Sevastopol to Novorossiysk.",
+        doi: "",
+        pdf: "papers/surface-drones-amyot-ariya.pdf",
+      },
+      {
+        title: "Multilateral Cooperation in a Multipolar World",
+        subtitle: "",
+        author: "Kayvan Amyot-Ariya",
+        topic: "International Organizations",
+        pages: 10,
+        summary:
+          "Argues that regional cooperation will be states\u2019 answer to multipolarity, and that regional groups will become more cohesive and keep a common front in global intergovernmental organizations.",
+        doi: "",
+        pdf: "papers/multilateral-cooperation-amyot-ariya.pdf",
+      },
+      {
+        title: "War Timing in Maritime Commercial States",
+        subtitle: "Testing Democratic Advantage Against Monarchical Continuity in the Anglo-Dutch Rivalry",
+        author: "Julie-Ann Bessette",
+        topic: "War and Regime Type",
+        pages: 20,
+        summary:
+          "Argues that monarchical continuity and centralized command produced better war timing than democratic institutions in the Anglo-Dutch wars, against conventional wisdom.",
+        doi: "",
+        pdf: "papers/war-timing-bessette.pdf",
+      },
+      {
+        title: "Canada\u2019s Forgotten War",
+        subtitle: "A Historical Examination of Canadian Participation in the Korean War",
+        author: "Zach Lidder",
+        topic: "Canadian Foreign Policy",
+        pages: 5,
+        summary:
+          "Why did Canada send its armed forces to fight in Korea? An examination of Canada\u2019s motivations for joining the Korean War.",
+        doi: "",
+        pdf: "papers/canadas-forgotten-war-lidder.pdf",
+      },
+    ],
+  },
 
   // ---------------------------------------------------------------------
   // MISSION
