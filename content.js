@@ -252,17 +252,6 @@ const SITE = {
       "Longer research papers by student contributors, each with full notes and bibliography. Open any paper as a PDF.",
     items: [
       {
-        title: "Surface Drones and the Potential Death of the Fleet-in-Being",
-        subtitle: "",
-        author: "Kayvan Amyot-Ariya",
-        topic: "Naval Warfare",
-        pages: 8,
-        summary:
-          "Ukraine\u2019s system of sea denial, leveraging land-based anti-ship missiles and a variety of uncrewed platforms, has added costs to the Russian Black Sea Fleet\u2019s operations and forced it to move its base from Sevastopol to Novorossiysk.",
-        doi: "",
-        pdf: "papers/surface-drones-amyot-ariya.pdf",
-      },
-      {
         title: "Multilateral Cooperation in a Multipolar World",
         subtitle: "",
         author: "Kayvan Amyot-Ariya",
